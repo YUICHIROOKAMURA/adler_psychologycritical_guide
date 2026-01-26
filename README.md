@@ -1,0 +1,2 @@
+# adler_psychologycritical_guide
+アドラー図解
